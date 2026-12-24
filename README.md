@@ -14,4 +14,6 @@ Ik heb 2 jaar ervaring in helpdesk en IT-support. Ik zoek een job als junior sys
 
 
 ## Contact
-[LinkedIn][https://www.linkedin.com/in/yetimenes] · [CV](zie repo) · [E-mail](mailto:enesyetim@hotmail.com)
+· [LinkedIn][https://www.linkedin.com/in/yetimenes] 
+· [CV]([Download mijn cv](https://github.com/yetimenz/cv/blob/main/CV_Enes_Yetim_IT_Support_Systeembeheer.pdf)
+· [E-mail](mailto:enesyetim@hotmail.com)
